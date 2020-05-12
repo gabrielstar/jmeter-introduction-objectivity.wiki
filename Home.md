@@ -1,1 +1,1 @@
-Startujemy 8:30.
+Startujemy 8:33.
